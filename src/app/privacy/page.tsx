@@ -19,7 +19,8 @@ export default function PrivacyPage() {
       <p>
         Handicon does not ask for your name or email, has no accounts, and does not use cookies,
         analytics or advertising. This website does not send your visit to Google or to any other
-        company for tracking.
+        company for tracking. The only thing on a page that comes from another company’s server is the
+        Product Hunt badge in the footer, explained below.
       </p>
 
       <h2>What the site saves on your device</h2>
@@ -32,9 +33,17 @@ export default function PrivacyPage() {
 
       <h2>Fonts, scripts and images</h2>
       <p>
-        Every font, icon and image on this site is served from the same address as the page. The site
-        does not load fonts or scripts from Google or from other outside servers, so your browser does
-        not contact them when you visit.
+        Every font, icon, script and image on this site is served from the same address as the page,
+        with one exception. The site does not load fonts or scripts from Google or from other outside
+        servers.
+      </p>
+      <p>
+        The exception is the Product Hunt badge in the footer. It is an image loaded from Product
+        Hunt’s servers, so when a page with the footer opens, your browser asks Product Hunt for it and
+        Product Hunt receives your IP address and browser details, as any website does when it serves an
+        image. If you click the badge, you go to Product Hunt’s site. We do not send Product Hunt
+        anything else, and Product Hunt’s own privacy policy explains what it does with the information
+        it receives.
       </p>
 
       <h2>Buttons that copy</h2>
