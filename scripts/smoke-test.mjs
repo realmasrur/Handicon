@@ -27,6 +27,16 @@ check(esm.iconNames.length === icons.length, `iconNames has ${esm.iconNames.leng
 check(cjs.iconNames.length === icons.length, "CommonJS build has a different icon count");
 
 for (const icon of icons) {
+  for (const alias of icon.aliases ?? []) {
+    const A = pascal(alias);
+    for (const [label, mod] of [["esm", esm], ["cjs", cjs]]) {
+      check(mod[A] === mod[pascal(icon.name)] && mod[`${A}Icon`], `${label}: alias ${A} should be the same icon as ${pascal(icon.name)}`);
+    }
+    check(dts.includes(`export declare const ${A}:`), `types: missing alias ${A}`);
+  }
+}
+
+for (const icon of icons) {
   const Name = pascal(icon.name);
   for (const [label, mod] of [["esm", esm], ["cjs", cjs]]) {
     check(mod[Name] && mod[`${Name}Icon`], `${label}: missing export ${Name} or ${Name}Icon`);

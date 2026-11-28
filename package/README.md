@@ -1,6 +1,6 @@
 # Handicon
 
-Soft, rounded icons for React. 103 icons on a 24px grid, including a set for AI products. Size, stroke and color are props, and icons you don't import stay out of your bundle.
+Soft, rounded icons for React. 148 icons on a 24px grid, including a set for AI products. Size, stroke and color are props, and icons you don't import stay out of your bundle.
 
 ```bash
 npm install handicon
@@ -83,14 +83,15 @@ The files use `currentColor`, so set `color` in CSS to recolor them when you inl
 <!-- icons:start -->
 - **AI** (10): `brain`, `bot`, `sparkles`, `neural-network`, `ai-chip`, `wand-sparkle`, `robot`, `magic-cursor`, `model`, `workflow`
 - **Business** (15): `briefcase`, `building`, `receipt`, `invoice`, `calculator`, `bank`, `coins`, `project-timeline`, `kanban-board`, `task-list`, `milestone`, `meeting`, `presentation`, `contract`, `signature`
-- **Communication** (6): `message`, `bell`, `mail`, `link`, `share`, `send`
-- **Files** (5): `folder`, `file-text`, `cloud-upload`, `cloud-download`, `download`
+- **Commerce** (6): `cart`, `shopping-bag`, `credit-card`, `gift`, `tag`, `percent`
+- **Communication** (11): `message`, `bell`, `mail`, `link`, `share`, `send`, `phone`, `reply`, `forward`, `thumbs-up`, `thumbs-down`
+- **Files** (8): `folder`, `file-text`, `cloud-upload`, `cloud-download`, `download`, `file`, `file-plus`, `upload`
 - **Data** (4): `analytics`, `pie-chart`, `trending-up`, `bar-chart`
-- **Media** (2): `image`, `video`
+- **Media** (11): `image`, `video`, `play`, `pause`, `volume`, `mute`, `music`, `headphones`, `film`, `camera`, `mic`
 - **Account** (8): `wallet`, `settings`, `user`, `users`, `lock`, `shield-check`, `users-group`, `fingerprint`
 - **Developer** (5): `code`, `zap`, `box`, `command`, `keyboard`
-- **Interface** (23): `search`, `calendar`, `star`, `heart`, `map-pin`, `home`, `grid`, `toggle-on`, `toggle-off`, `menu`, `apps`, `bookmark`, `help-circle`, `info-circle`, `alert-triangle`, `warning`, `eye`, `eye-off`, `filter`, `sort`, `more-horizontal`, `more-vertical`, `calendar-days`
-- **Actions** (10): `trash`, `refresh`, `plus-circle`, `minus-circle`, `check-circle`, `x-circle`, `copy`, `clipboard`, `undo`, `redo`
+- **Interface** (39): `search`, `calendar`, `star`, `heart`, `map-pin`, `home`, `grid`, `toggle-on`, `toggle-off`, `menu`, `apps`, `bookmark`, `help-circle`, `info-circle`, `alert-triangle`, `warning`, `eye`, `eye-off`, `filter`, `sort`, `more-horizontal`, `more-vertical`, `calendar-days`, `clock`, `timer`, `loading`, `spinner`, `sun`, `moon`, `globe`, `sidebar`, `panel-left`, `panel-right`, `maximize`, `minimize`, `fullscreen`, `wifi`, `battery`, `calendar-check`
+- **Actions** (16): `trash`, `refresh`, `plus-circle`, `minus-circle`, `check-circle`, `x-circle`, `copy`, `clipboard`, `undo`, `redo`, `x` (also `close`), `plus`, `minus`, `edit`, `save`, `print`
 - **Arrows** (9): `arrow-left-circle`, `arrow-right-circle`, `arrow-up-circle`, `arrow-down-circle`, `chevron-down`, `chevron-up`, `chevron-left`, `chevron-right`, `external-link`
 - **Design** (6): `crop`, `scan`, `brush`, `pencil`, `wand`, `layers`
 <!-- icons:end -->

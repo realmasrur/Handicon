@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0
+
+- Add 45 everyday icons: `x`, `plus`, `minus`, `edit`, `save`, `print`, `play`, `pause`, `volume`, `mute`, `music`, `headphones`, `film`, `camera`, `mic`, `clock`, `timer`, `loading`, `spinner`, `sun`, `moon`, `globe`, `sidebar`, `panel-left`, `panel-right`, `maximize`, `minimize`, `fullscreen`, `wifi`, `battery`, `calendar-check`, `phone`, `reply`, `forward`, `thumbs-up`, `thumbs-down`, `file`, `file-plus`, `upload`, and a new Commerce category with `cart`, `shopping-bag`, `credit-card`, `gift`, `tag`, `percent`.
+- Add `Close` as another name for `X`. Icons can now have aliases.
+- Redraw six existing icons, keeping their names: `bell` (cleaner), `toggle-off` (shows a knob on the left), `scan` (viewfinder with a scan line), `briefcase` (simpler clasp), `apps` (nine dots, so it no longer looks like `grid`), `neural-network` (clearer spacing).
+
 ## 0.2.2
 
 - Add a Business category: `briefcase`, `building`, `receipt`, `invoice`, `calculator`, `bank`, `coins`, `project-timeline`, `kanban-board`, `task-list`, `milestone`, `meeting`, `presentation`, `contract`, `signature`.

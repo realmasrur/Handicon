@@ -116,7 +116,52 @@ export type IconName =
   | "presentation"
   | "contract"
   | "signature"
-  | "fingerprint";
+  | "fingerprint"
+  | "x"
+  | "plus"
+  | "minus"
+  | "edit"
+  | "save"
+  | "print"
+  | "play"
+  | "pause"
+  | "volume"
+  | "mute"
+  | "music"
+  | "headphones"
+  | "film"
+  | "camera"
+  | "mic"
+  | "clock"
+  | "timer"
+  | "loading"
+  | "spinner"
+  | "sun"
+  | "moon"
+  | "globe"
+  | "sidebar"
+  | "panel-left"
+  | "panel-right"
+  | "maximize"
+  | "minimize"
+  | "fullscreen"
+  | "wifi"
+  | "battery"
+  | "calendar-check"
+  | "phone"
+  | "reply"
+  | "forward"
+  | "thumbs-up"
+  | "thumbs-down"
+  | "file"
+  | "file-plus"
+  | "upload"
+  | "cart"
+  | "shopping-bag"
+  | "credit-card"
+  | "gift"
+  | "tag"
+  | "percent";
 
 export declare const iconNames: readonly IconName[];
 
@@ -326,3 +371,95 @@ export declare const Signature: HandiconComponent;
 export declare const SignatureIcon: HandiconComponent;
 export declare const Fingerprint: HandiconComponent;
 export declare const FingerprintIcon: HandiconComponent;
+export declare const X: HandiconComponent;
+export declare const XIcon: HandiconComponent;
+export declare const Plus: HandiconComponent;
+export declare const PlusIcon: HandiconComponent;
+export declare const Minus: HandiconComponent;
+export declare const MinusIcon: HandiconComponent;
+export declare const Edit: HandiconComponent;
+export declare const EditIcon: HandiconComponent;
+export declare const Save: HandiconComponent;
+export declare const SaveIcon: HandiconComponent;
+export declare const Print: HandiconComponent;
+export declare const PrintIcon: HandiconComponent;
+export declare const Play: HandiconComponent;
+export declare const PlayIcon: HandiconComponent;
+export declare const Pause: HandiconComponent;
+export declare const PauseIcon: HandiconComponent;
+export declare const Volume: HandiconComponent;
+export declare const VolumeIcon: HandiconComponent;
+export declare const Mute: HandiconComponent;
+export declare const MuteIcon: HandiconComponent;
+export declare const Music: HandiconComponent;
+export declare const MusicIcon: HandiconComponent;
+export declare const Headphones: HandiconComponent;
+export declare const HeadphonesIcon: HandiconComponent;
+export declare const Film: HandiconComponent;
+export declare const FilmIcon: HandiconComponent;
+export declare const Camera: HandiconComponent;
+export declare const CameraIcon: HandiconComponent;
+export declare const Mic: HandiconComponent;
+export declare const MicIcon: HandiconComponent;
+export declare const Clock: HandiconComponent;
+export declare const ClockIcon: HandiconComponent;
+export declare const Timer: HandiconComponent;
+export declare const TimerIcon: HandiconComponent;
+export declare const Loading: HandiconComponent;
+export declare const LoadingIcon: HandiconComponent;
+export declare const Spinner: HandiconComponent;
+export declare const SpinnerIcon: HandiconComponent;
+export declare const Sun: HandiconComponent;
+export declare const SunIcon: HandiconComponent;
+export declare const Moon: HandiconComponent;
+export declare const MoonIcon: HandiconComponent;
+export declare const Globe: HandiconComponent;
+export declare const GlobeIcon: HandiconComponent;
+export declare const Sidebar: HandiconComponent;
+export declare const SidebarIcon: HandiconComponent;
+export declare const PanelLeft: HandiconComponent;
+export declare const PanelLeftIcon: HandiconComponent;
+export declare const PanelRight: HandiconComponent;
+export declare const PanelRightIcon: HandiconComponent;
+export declare const Maximize: HandiconComponent;
+export declare const MaximizeIcon: HandiconComponent;
+export declare const Minimize: HandiconComponent;
+export declare const MinimizeIcon: HandiconComponent;
+export declare const Fullscreen: HandiconComponent;
+export declare const FullscreenIcon: HandiconComponent;
+export declare const Wifi: HandiconComponent;
+export declare const WifiIcon: HandiconComponent;
+export declare const Battery: HandiconComponent;
+export declare const BatteryIcon: HandiconComponent;
+export declare const CalendarCheck: HandiconComponent;
+export declare const CalendarCheckIcon: HandiconComponent;
+export declare const Phone: HandiconComponent;
+export declare const PhoneIcon: HandiconComponent;
+export declare const Reply: HandiconComponent;
+export declare const ReplyIcon: HandiconComponent;
+export declare const Forward: HandiconComponent;
+export declare const ForwardIcon: HandiconComponent;
+export declare const ThumbsUp: HandiconComponent;
+export declare const ThumbsUpIcon: HandiconComponent;
+export declare const ThumbsDown: HandiconComponent;
+export declare const ThumbsDownIcon: HandiconComponent;
+export declare const File: HandiconComponent;
+export declare const FileIcon: HandiconComponent;
+export declare const FilePlus: HandiconComponent;
+export declare const FilePlusIcon: HandiconComponent;
+export declare const Upload: HandiconComponent;
+export declare const UploadIcon: HandiconComponent;
+export declare const Cart: HandiconComponent;
+export declare const CartIcon: HandiconComponent;
+export declare const ShoppingBag: HandiconComponent;
+export declare const ShoppingBagIcon: HandiconComponent;
+export declare const CreditCard: HandiconComponent;
+export declare const CreditCardIcon: HandiconComponent;
+export declare const Gift: HandiconComponent;
+export declare const GiftIcon: HandiconComponent;
+export declare const Tag: HandiconComponent;
+export declare const TagIcon: HandiconComponent;
+export declare const Percent: HandiconComponent;
+export declare const PercentIcon: HandiconComponent;
+export declare const Close: HandiconComponent;
+export declare const CloseIcon: HandiconComponent;

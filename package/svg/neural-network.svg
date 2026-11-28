@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-  <circle cx="4.5" cy="7" r="1.9"/>
-  <circle cx="4.5" cy="17" r="1.9"/>
-  <circle cx="12" cy="7" r="1.9"/>
-  <circle cx="12" cy="17" r="1.9"/>
+  <circle cx="4.5" cy="6" r="1.9"/>
+  <circle cx="4.5" cy="18" r="1.9"/>
+  <circle cx="12" cy="6" r="1.9"/>
+  <circle cx="12" cy="18" r="1.9"/>
   <circle cx="19.5" cy="12" r="1.9"/>
-  <path d="M6.4 7L10.1 7"/>
-  <path d="M5.64 8.52L10.86 15.48"/>
-  <path d="M5.64 15.48L10.86 8.52"/>
-  <path d="M6.4 17L10.1 17"/>
-  <path d="M13.58 8.05L17.92 10.95"/>
-  <path d="M13.58 15.95L17.92 13.05"/>
+  <path d="M6.4 6L10.1 6"/>
+  <path d="M5.51 7.61L10.99 16.39"/>
+  <path d="M5.51 16.39L10.99 7.61"/>
+  <path d="M6.4 18L10.1 18"/>
+  <path d="M13.48 7.19L18.02 10.81"/>
+  <path d="M13.48 16.81L18.02 13.19"/>
 </svg>

@@ -150,9 +150,15 @@ ${icons
   .join("\n")}
 `;
 
-writeFileSync(join(dist, "index.js"), esm);
-writeFileSync(join(dist, "index.cjs"), cjs);
-writeFileSync(join(dist, "index.d.ts"), dts);
+// Aliases: extra names for the same icon, for example Close for X.
+const aliasPairs = icons.flatMap((i) => (i.aliases || []).map((a) => ({ component: i.component, alias: pascal(a) })));
+const esmOut = esm.replace(/\n};\n$/, "\n" + aliasPairs.map((a) => `  ${a.component} as ${a.alias},\n  ${a.component} as ${a.alias}Icon,`).join("\n") + "\n};\n");
+const cjsOut = cjs.replace(/\n};\n$/, "\n" + aliasPairs.map((a) => `  ${a.alias}: ${a.component},\n  ${a.alias}Icon: ${a.component},`).join("\n") + "\n};\n");
+const dtsOut = dts + aliasPairs.map((a) => `export declare const ${a.alias}: HandiconComponent;\nexport declare const ${a.alias}Icon: HandiconComponent;`).join("\n") + "\n";
+
+writeFileSync(join(dist, "index.js"), esmOut);
+writeFileSync(join(dist, "index.cjs"), cjsOut);
+writeFileSync(join(dist, "index.d.ts"), dtsOut);
 
 // ---------- raw svg files ----------
 const svgString = (icon, { stroke = "currentColor", strokeWidth = DEFAULT_STROKE, size = 24 } = {}) =>
@@ -167,8 +173,8 @@ writeFileSync(
     {
       defaultStrokeWidth: DEFAULT_STROKE,
       categories,
-      icons: icons.map(({ name, component, category, tags, body, nodes }) => ({
-        name, component, category, tags, body, nodes,
+      icons: icons.map(({ name, component, category, tags, body, nodes, aliases }) => ({
+        name, component, category, tags, body, nodes, aliases,
       })),
     },
     null,
@@ -181,7 +187,7 @@ const readmePath = join(pkgDir, "README.md");
 if (existsSync(readmePath)) {
   const list = categories
     .map((c) => {
-      const names = icons.filter((i) => i.category === c).map((i) => "`" + i.name + "`");
+      const names = icons.filter((i) => i.category === c).map((i) => "`" + i.name + "`" + (i.aliases && i.aliases.length ? " (also `" + i.aliases.join("`, `") + "`)" : ""));
       return `- **${c}** (${names.length}): ${names.join(", ")}`;
     })
     .join("\n");
