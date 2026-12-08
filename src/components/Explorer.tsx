@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { categories, icons, type IconData } from "@/lib/icons";
+import { CategoryMenu } from "./CategoryMenu";
 import { IconDetail } from "./IconDetail";
 import { SvgIcon } from "./SvgIcon";
 
@@ -25,6 +26,14 @@ export function Explorer() {
         tokens.every((t) => haystack(icon).includes(t)),
     );
   }, [query, category]);
+
+  const options = useMemo(
+    () => [
+      { value: "All", label: "All icons", count: icons.length },
+      ...categories.map((c) => ({ value: c, label: c, count: icons.filter((i) => i.category === c).length })),
+    ],
+    [],
+  );
 
   // Press "/" anywhere to jump to the search field.
   useEffect(() => {
@@ -67,20 +76,14 @@ export function Explorer() {
             <input
               ref={searchRef}
               type="search"
-              placeholder="Search by name or idea, like “alert” or “save”"
+              placeholder="Search icons, like “alert” or “save”"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
             />
             <kbd className="search__key" aria-hidden="true">/</kbd>
           </label>
 
-          <div className="chips" role="group" aria-label="Category">
-            {["All", ...categories].map((c) => (
-              <button key={c} type="button" className="chip" aria-pressed={category === c} onClick={() => setCategory(c)}>
-                {c}
-              </button>
-            ))}
-          </div>
+          <CategoryMenu options={options} value={category} onChange={setCategory} />
         </div>
 
         {filtered.length > 0 ? (
