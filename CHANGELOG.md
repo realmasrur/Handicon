@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.0
+
+- Add 51 icons in two new categories and across existing ones.
+- **Wellness:** `bed`, `bed-double`, `sleep`, `moon-zzz`, `alarm`, `alarm-snooze`, `sunrise`, `sunset`, `yoga`, `meditation`, `heart-pulse`, `activity`, `droplet`, `leaf`, `plant`.
+- **Rewards:** `sparkle`, `stars`, `crown`, `diamond`, `gem`, `badge`, `verified`, `award`, `trophy`, `target`, `flag`, `rocket`, `lightning`, `bolt`.
+- **Arrows:** `arrow-left`, `arrow-right`, `arrow-up`, `arrow-down`, `external`.
+- **AI:** `prompt`, `token`, `agent`, `chat-ai`, `generate`, `image-ai`, `voice-ai`.
+- **Interface, Actions and Communication:** `check`, `info`, `alert`, `link-2`, `copy-2`, `trash-2`, `edit-2`.
+- **Data and Developer:** `database`, `server`, `api`.
+- `menu` and `Close` were already in the set, so they are unchanged.
+
 ## 0.3.0
 
 - Add 45 everyday icons: `x`, `plus`, `minus`, `edit`, `save`, `print`, `play`, `pause`, `volume`, `mute`, `music`, `headphones`, `film`, `camera`, `mic`, `clock`, `timer`, `loading`, `spinner`, `sun`, `moon`, `globe`, `sidebar`, `panel-left`, `panel-right`, `maximize`, `minimize`, `fullscreen`, `wifi`, `battery`, `calendar-check`, `phone`, `reply`, `forward`, `thumbs-up`, `thumbs-down`, `file`, `file-plus`, `upload`, and a new Commerce category with `cart`, `shopping-bag`, `credit-card`, `gift`, `tag`, `percent`.

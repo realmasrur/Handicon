@@ -65,6 +65,23 @@ const ray = (a, r1, r2, op) => {
   return '<path d="M' + x1 + " " + y1 + "L" + x2 + " " + y2 + '"' + (op < 1 ? ' opacity="' + op + '"' : "") + "/>";
 };
 
+const star5 = (cx, cy, R, ri) => {
+  const pts = [];
+  for (let k = 0; k < 10; k++) pts.push(polar(cx, cy, k % 2 === 0 ? R : ri, -90 + k * 36).join(" "));
+  return `M${pts.join("L")}z`;
+};
+// Scalloped seal outline: radius wobbles n times around the circle.
+const seal = (cx, cy, R, n, amp) => {
+  const pts = [];
+  const steps = n * 8;
+  for (let k = 0; k < steps; k++) {
+    const t = (k / steps) * Math.PI * 2;
+    const r = R + amp * Math.cos(n * t);
+    pts.push(r2(cx + r * Math.sin(t)) + " " + r2(cy - r * Math.cos(t)));
+  }
+  return `M${pts.join("L")}z`;
+};
+
 const defs = [
   // Row 1
   ["message", "Communication", ["chat", "comment", "bubble", "talk"],
@@ -385,11 +402,126 @@ const defs = [
     `<path d="M3.5 12.2V4.5a1 1 0 0 1 1-1h7.7a1 1 0 0 1 .7.3l8.1 8.1a1 1 0 0 1 0 1.4l-7.7 7.7a1 1 0 0 1-1.4 0L3.8 12.9a1 1 0 0 1-.3-.7z"/>${dot(8, 8, 1.3)}`],
   ["percent", "Commerce", ["discount", "sale", "offer", "rate", "deal", "tax"],
     `<path d="M18.5 5.5 5.5 18.5"/><circle cx="7" cy="7" r="2.3"/><circle cx="17" cy="17" r="2.3"/>`],
+
+  // ---- Added in 0.4.0 ----
+  // ---- Wellness ----
+  ["bed", "Wellness", ["sleep", "bedroom", "rest", "hotel", "night"],
+    `<path d="M3.5 4.5V20M3.5 16.5h17V20"/><rect x="6" y="9.5" width="4.5" height="3.5" rx="1.75"/><path d="M13 16.5v-4.5a2 2 0 0 1 2-2h3.5a2 2 0 0 1 2 2v4.5"/>`],
+  ["bed-double", "Wellness", ["bedroom", "hotel", "sleep", "two guests", "rest"],
+    `<path d="M5.5 11.5V7a2.5 2.5 0 0 1 2.5-2.5h8A2.5 2.5 0 0 1 18.5 7v4.5"/><rect x="3" y="11.5" width="18" height="6" rx="2"/><path d="M5.5 20v-2.5M18.5 20v-2.5M12 11.5V8"/><path d="M8 8.2h2.5M13.5 8.2H16"/>`],
+  ["sleep", "Wellness", ["zzz", "rest", "nap", "night", "dream", "tired"],
+    `<circle cx="10.5" cy="13.5" r="8"/><path d="M7 13q1.25 1.4 2.5 0M11.5 13q1.25 1.4 2.5 0M9.5 17.2h2.2"/><path d="M16.5 3h3.6l-3.6 4h3.6"/>`],
+  ["moon-zzz", "Wellness", ["night", "sleep", "zzz", "bedtime", "dream", "dark"],
+    `<path d="M17.3 16.1A6.8 6.8 0 0 1 8.4 7.2 6.8 6.8 0 1 0 17.3 16.1z"/><path d="M14 3.5h3.5L14 7.5h3.5M18.5 10.5h2.5L18.5 13.5h2.5"/>`],
+  ["alarm", "Wellness", ["clock", "wake", "morning", "timer", "ring"],
+    `<circle cx="12" cy="13" r="7.5"/><path d="M12 9.2v4l2.4 1.6M3.5 6.5 6.8 3.5M20.5 6.5l-3.3-3"/>`],
+  ["alarm-snooze", "Wellness", ["snooze", "sleep in", "clock", "wake", "delay", "zzz"],
+    `<circle cx="12" cy="13" r="7.5"/><path d="M9.8 10.8h4.4l-4.4 4.8h4.4M3.5 6.5 6.8 3.5M20.5 6.5l-3.3-3"/>`],
+  ["sunrise", "Wellness", ["morning", "dawn", "sun", "day", "start", "wake"],
+    `<path d="M3 19h18M7 19a5 5 0 0 1 10 0"/><path d="M12 3.5v5M9.5 6 12 3.5 14.5 6M5.8 12.8l1.2 1.2M18.2 12.8 17 14M2.5 16h1.8M19.7 16h1.8"/>`],
+  ["sunset", "Wellness", ["evening", "dusk", "sun", "night", "end", "golden hour"],
+    `<path d="M3 19h18M7 19a5 5 0 0 1 10 0"/><path d="M12 8.5v-5M9.5 6 12 8.5 14.5 6M5.8 12.8l1.2 1.2M18.2 12.8 17 14M2.5 16h1.8M19.7 16h1.8"/>`],
+  ["yoga", "Wellness", ["stretch", "pose", "fitness", "balance", "tree pose", "exercise"],
+    `<circle cx="12" cy="4.6" r="1.9"/><path d="M12 8.5v7M12 10 7.5 6.8M12 10l4.5-3.2"/><path d="M12 15.5V21M12 16l4.3 1.3-3.8 2.2"/>`],
+  ["meditation", "Wellness", ["calm", "mindfulness", "zen", "lotus", "relax", "breathe"],
+    `<circle cx="12" cy="5.5" r="2.2"/><path d="M12 9.5v4.5M12 10.5c-2.7 0-4.7 1.6-5.7 4.5M12 10.5c2.7 0 4.7 1.6 5.7 4.5"/><path d="M4.5 20c0-2 3.4-3.6 7.5-3.6s7.5 1.6 7.5 3.6z"/>`],
+  ["heart-pulse", "Wellness", ["health", "heartbeat", "cardio", "medical", "ecg", "vitals"],
+    `<path d="M12 20.5C7 17 3.5 13.8 3.5 9.8A4.3 4.3 0 0 1 12 8a4.3 4.3 0 0 1 8.5 1.8c0 4-3.5 7.2-8.5 10.7z"/><path d="M6.5 12.5H9l1.4-2.4 2.4 4.8 1.5-2.4h2.2"/>`],
+  ["activity", "Wellness", ["pulse", "heartbeat", "fitness", "monitor", "vitals", "stats"],
+    `<path d="M3 12h4l2.5-7 5 14 2.5-7H21"/>`],
+  ["droplet", "Wellness", ["water", "drop", "hydration", "liquid", "rain", "tear"],
+    `<path d="M12 3.5C9 7 6 10 6 14a6 6 0 0 0 12 0c0-4-3-7-6-10.5z"/><path d="M9.6 15a2.7 2.7 0 0 0 2.4 2.5"/>`],
+  ["leaf", "Wellness", ["nature", "eco", "green", "organic", "plant", "natural"],
+    `<path d="M5 19.5C4.5 11 9.5 4.5 20 4c.5 10-5.5 16-15 15.5z"/><path d="M5 19.5 13.5 11"/>`],
+  ["plant", "Wellness", ["sprout", "grow", "seedling", "garden", "growth", "nature"],
+    `<path d="M12 21v-9"/><path d="M12 14.5C8 14.5 5.5 12 5.5 8.5c3.5 0 6.5 2 6.5 6z"/><path d="M12 11.5c0-4 2.5-6.5 6.5-6.5 0 4-2.5 6.5-6.5 6.5z"/><path d="M8.5 21h7"/>`],
+
+  // ---- Rewards ----
+  ["sparkle", "Rewards", ["shine", "new", "magic", "star", "twinkle", "glitter"],
+    `<path d="${star(12, 12, 9.5)}"/>`],
+  ["stars", "Rewards", ["rating", "favorite", "review", "shine", "top", "featured"],
+    `<path d="${star5(9.5, 13.5, 7.2, 3.4)}"/><path d="${star(19, 5.5, 2.8)}"/>${dot(19.5, 15.5, 1)}`],
+  ["crown", "Rewards", ["king", "queen", "royal", "premium", "pro", "vip", "winner"],
+    `<path d="M4.2 17.5 3.5 8l4.8 4.2L12 5.5l3.7 6.7L20.5 8l-.7 9.5z"/><path d="M4.5 20.5h15"/>`],
+  ["diamond", "Rewards", ["jewel", "premium", "luxury", "gem", "pro", "value"],
+    `<path d="M7 4h10l4 5-9 11L3 9z"/><path d="M3 9h18M9.5 4 8 9l4 11 4-11-1.5-5"/>`],
+  ["gem", "Rewards", ["jewel", "crystal", "gemstone", "treasure", "rare", "premium"],
+    `<path d="M12 3.2 20.3 12 12 20.8 3.7 12z"/><path d="M3.7 12h16.6M12 3.2 9 12l3 8.8 3-8.8z"/>`],
+  ["badge", "Rewards", ["seal", "label", "tag", "rank", "level", "emblem"],
+    `<path d="${seal(12, 12, 8.6, 8, 0.9)}"/><path d="${star5(12, 12.3, 3.6, 1.7)}"/>`],
+  ["verified", "Rewards", ["check", "approved", "trusted", "authentic", "seal", "blue tick"],
+    `<path d="${seal(12, 12, 8.6, 8, 0.9)}"/><path d="m8.6 12.2 2.4 2.4 4.4-4.6"/>`],
+  ["award", "Rewards", ["medal", "prize", "ribbon", "achievement", "winner", "honor"],
+    `<circle cx="12" cy="9.5" r="5.8"/><path d="m8.7 14.3-1.7 7 5-2.6 5 2.6-1.7-7"/>${dot(12, 9.5, 1.2)}`],
+  ["trophy", "Rewards", ["winner", "cup", "champion", "prize", "success", "goal"],
+    `<path d="M7.5 4h9v5.5a4.5 4.5 0 0 1-9 0z"/><path d="M7.5 6.2H5a1 1 0 0 0-1 1v.3a3.5 3.5 0 0 0 3.7 3.5M16.5 6.2H19a1 1 0 0 1 1 1v.3a3.5 3.5 0 0 1-3.7 3.5"/><path d="M12 14v4M8.5 20.5h7M9.5 18h5"/>`],
+  ["target", "Rewards", ["goal", "aim", "focus", "bullseye", "objective", "precision"],
+    `${ring}<circle cx="12" cy="12" r="5"/>${dot(12, 12, 1.3)}`],
+  ["flag", "Rewards", ["milestone", "finish", "report", "banner", "goal", "mark"],
+    `<path d="M5.5 21V3.5"/><path d="M5.5 4.5h13.5l-3 4.3 3 4.2H5.5"/>`],
+  ["rocket", "Rewards", ["launch", "startup", "boost", "speed", "space", "deploy"],
+    `<path d="M12 2.5c3.5 2.5 5 6 5 9.5l-2 3.5H9L7 12c0-3.5 1.5-7 5-9.5z"/><circle cx="12" cy="9" r="1.6"/><path d="M7 12.5 4.5 16l3 .5M17 12.5l2.5 3.5-3 .5M10.5 18.5 12 21l1.5-2.5"/>`],
+  ["lightning", "Rewards", ["storm", "thunder", "weather", "power", "strike", "cloud"],
+    `<path d="M16.5 15.5h.5a4 4 0 0 0 .6-7.95A5.6 5.6 0 0 0 7 9.2a4.2 4.2 0 0 0-.3 8.3"/><path d="m12.5 11-2.5 4.5h4l-2.5 4.5"/>`],
+  ["bolt", "Rewards", ["power", "energy", "fast", "charge", "flash", "electric"],
+    `${ring}<path d="M12.8 6.5 8.5 12.7h3.3l-.6 4.8 4.3-6.2h-3.3z"/>`],
+
+  // ---- Arrows ----
+  ["arrow-left", "Arrows", ["back", "previous", "return", "west", "direction"],
+    `<path d="M20 12H4M10 6l-6 6 6 6"/>`],
+  ["arrow-right", "Arrows", ["next", "forward", "continue", "east", "direction"],
+    `<path d="M4 12h16M14 6l6 6-6 6"/>`],
+  ["arrow-up", "Arrows", ["top", "increase", "north", "direction", "rise"],
+    `<path d="M12 20V4M6 10l6-6 6 6"/>`],
+  ["arrow-down", "Arrows", ["bottom", "decrease", "south", "direction", "drop"],
+    `<path d="M12 4v16M6 14l6 6 6-6"/>`],
+  ["external", "Arrows", ["open", "new window", "launch", "browser", "tab", "outside"],
+    `<path d="M20.5 12.5v4a3 3 0 0 1-3 3h-11a3 3 0 0 1-3-3v-9a3 3 0 0 1 3-3h4"/><path d="M14 3.5h6.5V10M20.5 3.5 11 13"/>`],
+
+  // ---- Interface / Actions / Communication ----
+  ["check", "Actions", ["done", "tick", "yes", "confirm", "complete", "success"],
+    `<path d="m4.5 12.5 5 5 10-11"/>`],
+  ["info", "Interface", ["information", "about", "details", "note", "help", "tip"],
+    `<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><path d="M12 11v5.2"/>${dot(12, 7.9, 1)}`],
+  ["alert", "Interface", ["warning", "attention", "important", "notice", "problem", "error"],
+    `<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><path d="M12 7.5v5.2"/>${dot(12, 16.2, 1)}`],
+  ["link-2", "Communication", ["chain", "url", "connect", "attach", "join", "hyperlink"],
+    `<path d="M10 7.5H7.5a4.5 4.5 0 0 0 0 9H10M14 7.5h2.5a4.5 4.5 0 0 1 0 9H14M8.5 12h7"/>`],
+  ["copy-2", "Actions", ["duplicate", "clone", "pages", "paste", "documents", "stack"],
+    `<rect x="8" y="8.5" width="13" height="12.5" rx="2.5"/><path d="M5.5 15.5H5.2a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2H13a2 2 0 0 1 2 2v.5"/><path d="M11.5 13.2h6M11.5 16.8h3.5"/>`],
+  ["trash-2", "Actions", ["delete", "remove", "bin", "discard", "garbage", "erase"],
+    `<path d="M3.5 6.5h17M9 6.5V5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5v1.5"/><path d="M5.5 6.5l.9 12.2a2 2 0 0 0 2 1.8h7.2a2 2 0 0 0 2-1.8l.9-12.2"/><path d="m10 11 4 5.5M14 11l-4 5.5"/>`],
+  ["edit-2", "Actions", ["pen", "write", "modify", "sign", "compose", "rename"],
+    `<path d="M15.2 4.3a2.1 2.1 0 0 1 3 0l1.5 1.5a2.1 2.1 0 0 1 0 3L8.8 19.7 4 20.5l.8-4.8z"/><path d="m13.2 6.3 4.5 4.5M13 20.5h7.5"/>`],
+
+  // ---- AI ----
+  ["prompt", "AI", ["input", "ask", "command", "chat", "instruction", "terminal"],
+    `<path d="M12 5H6.5A3.5 3.5 0 0 0 3 8.5v7A3.5 3.5 0 0 0 6.5 19h11a3.5 3.5 0 0 0 3.5-3.5V12"/><path d="m7.5 10.5 3 2.5-3 2.5M12.5 16h4"/><path d="${star(18, 6.2, 3.7)}"/>`],
+  ["token", "AI", ["llm", "text", "chunk", "word", "context", "usage"],
+    `<rect x="3" y="4.5" width="10" height="5.5" rx="2.2"/><rect x="15" y="4.5" width="6" height="5.5" rx="2.2"/><rect x="3" y="13.5" width="6" height="5.5" rx="2.2"/><rect x="11" y="13.5" width="10" height="5.5" rx="2.2"/>`],
+  ["agent", "AI", ["assistant", "autonomous", "ai", "helper", "copilot", "user"],
+    `<circle cx="10" cy="9" r="3.4"/><path d="M3.5 20.5c0-3.8 2.8-6 6.5-6s6.5 2.2 6.5 6z"/><path d="${star(18.7, 5.8, 3)}"/>`],
+  ["chat-ai", "AI", ["assistant", "message", "conversation", "bot", "reply", "sparkle"],
+    `<path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-4 3.5V17H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="${star(12, 10.5, 3.3)}"/>`],
+  ["generate", "AI", ["create", "magic", "auto", "make", "ai", "sparkle"],
+    `<path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="${star(12, 12, 5)}"/>`],
+  ["image-ai", "AI", ["picture", "generate", "art", "photo", "diffusion", "sparkle"],
+    `<path d="M11 5H5.5A2.5 2.5 0 0 0 3 7.5v11A2.5 2.5 0 0 0 5.5 21h11a2.5 2.5 0 0 0 2.5-2.5V13"/><path d="m3.5 18 4.5-4.5 3.5 3.5 2.5-2.5L19 17"/><path d="${star(17.5, 6.5, 3.8)}"/>`],
+  ["voice-ai", "AI", ["speech", "mic", "assistant", "audio", "talk", "sparkle"],
+    `<rect x="7" y="3" width="7" height="11.5" rx="3.5"/><path d="M4 11.5a6.5 6.5 0 0 0 13 0M10.5 18v3M7.5 21h6"/><path d="${star(19, 6.5, 3.2)}"/>`],
+
+  // ---- Data / Developer ----
+  ["database", "Data", ["storage", "sql", "data", "table", "records", "backend"],
+    `<path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3z"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>`],
+  ["server", "Developer", ["hosting", "rack", "backend", "infrastructure", "machine", "cloud"],
+    `<rect x="3" y="4" width="18" height="7" rx="2.5"/><rect x="3" y="13" width="18" height="7" rx="2.5"/>${dot(7, 7.5, 1)}${dot(7, 16.5, 1)}<path d="M11.5 7.5H17M11.5 16.5H17"/>`],
+  ["api", "Developer", ["endpoint", "rest", "integration", "interface", "json", "connect"],
+    `<path d="M8.5 4.5C6.7 4.5 6.5 5.7 6.5 7.3v2c0 1.5-.8 2.7-2.5 2.7 1.7 0 2.5 1.2 2.5 2.7v2c0 1.6.2 2.8 2 2.8M15.5 4.5c1.8 0 2 1.2 2 2.8v2c0 1.5.8 2.7 2.5 2.7-1.7 0-2.5 1.2-2.5 2.7v2c0 1.6-.2 2.8-2 2.8"/>${dot(10.5, 12, 1)}${dot(13.5, 12, 1)}`],
 ];
 
 export const categories = [
   "AI", "Business", "Commerce", "Communication", "Files", "Data", "Media", "Account",
-  "Developer", "Interface", "Actions", "Arrows", "Design",
+  "Developer", "Interface", "Actions", "Arrows", "Design", "Wellness", "Rewards",
 ];
 
 export const icons = defs.map(([name, category, tags, body, aliases = []]) => ({ name, category, tags, body, aliases }));

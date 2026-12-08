@@ -182,8 +182,59 @@ const CreditCard = /*#__PURE__*/ createIcon("credit-card", "CreditCard", [["rect
 const Gift = /*#__PURE__*/ createIcon("gift", "Gift", [["rect",{"x":"3.5","y":"9","width":"17","height":"4","rx":"1"}],["path",{"d":"M5 13v6.5A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V13M12 9v12"}],["path",{"d":"M12 9C10 9 7.5 8 7.5 6.2 7.5 4.9 8.6 4 9.8 4 11 4 12 6 12 9zM12 9c2 0 4.5-1 4.5-2.8C16.5 4.9 15.4 4 14.2 4 13 4 12 6 12 9z"}]]);
 const Tag = /*#__PURE__*/ createIcon("tag", "Tag", [["path",{"d":"M3.5 12.2V4.5a1 1 0 0 1 1-1h7.7a1 1 0 0 1 .7.3l8.1 8.1a1 1 0 0 1 0 1.4l-7.7 7.7a1 1 0 0 1-1.4 0L3.8 12.9a1 1 0 0 1-.3-.7z"}],["circle",{"cx":"8","cy":"8","r":"1.3","fill":"currentColor","stroke":"none"}]]);
 const Percent = /*#__PURE__*/ createIcon("percent", "Percent", [["path",{"d":"M18.5 5.5 5.5 18.5"}],["circle",{"cx":"7","cy":"7","r":"2.3"}],["circle",{"cx":"17","cy":"17","r":"2.3"}]]);
+const Bed = /*#__PURE__*/ createIcon("bed", "Bed", [["path",{"d":"M3.5 4.5V20M3.5 16.5h17V20"}],["rect",{"x":"6","y":"9.5","width":"4.5","height":"3.5","rx":"1.75"}],["path",{"d":"M13 16.5v-4.5a2 2 0 0 1 2-2h3.5a2 2 0 0 1 2 2v4.5"}]]);
+const BedDouble = /*#__PURE__*/ createIcon("bed-double", "BedDouble", [["path",{"d":"M5.5 11.5V7a2.5 2.5 0 0 1 2.5-2.5h8A2.5 2.5 0 0 1 18.5 7v4.5"}],["rect",{"x":"3","y":"11.5","width":"18","height":"6","rx":"2"}],["path",{"d":"M5.5 20v-2.5M18.5 20v-2.5M12 11.5V8"}],["path",{"d":"M8 8.2h2.5M13.5 8.2H16"}]]);
+const Sleep = /*#__PURE__*/ createIcon("sleep", "Sleep", [["circle",{"cx":"10.5","cy":"13.5","r":"8"}],["path",{"d":"M7 13q1.25 1.4 2.5 0M11.5 13q1.25 1.4 2.5 0M9.5 17.2h2.2"}],["path",{"d":"M16.5 3h3.6l-3.6 4h3.6"}]]);
+const MoonZzz = /*#__PURE__*/ createIcon("moon-zzz", "MoonZzz", [["path",{"d":"M17.3 16.1A6.8 6.8 0 0 1 8.4 7.2 6.8 6.8 0 1 0 17.3 16.1z"}],["path",{"d":"M14 3.5h3.5L14 7.5h3.5M18.5 10.5h2.5L18.5 13.5h2.5"}]]);
+const Alarm = /*#__PURE__*/ createIcon("alarm", "Alarm", [["circle",{"cx":"12","cy":"13","r":"7.5"}],["path",{"d":"M12 9.2v4l2.4 1.6M3.5 6.5 6.8 3.5M20.5 6.5l-3.3-3"}]]);
+const AlarmSnooze = /*#__PURE__*/ createIcon("alarm-snooze", "AlarmSnooze", [["circle",{"cx":"12","cy":"13","r":"7.5"}],["path",{"d":"M9.8 10.8h4.4l-4.4 4.8h4.4M3.5 6.5 6.8 3.5M20.5 6.5l-3.3-3"}]]);
+const Sunrise = /*#__PURE__*/ createIcon("sunrise", "Sunrise", [["path",{"d":"M3 19h18M7 19a5 5 0 0 1 10 0"}],["path",{"d":"M12 3.5v5M9.5 6 12 3.5 14.5 6M5.8 12.8l1.2 1.2M18.2 12.8 17 14M2.5 16h1.8M19.7 16h1.8"}]]);
+const Sunset = /*#__PURE__*/ createIcon("sunset", "Sunset", [["path",{"d":"M3 19h18M7 19a5 5 0 0 1 10 0"}],["path",{"d":"M12 8.5v-5M9.5 6 12 8.5 14.5 6M5.8 12.8l1.2 1.2M18.2 12.8 17 14M2.5 16h1.8M19.7 16h1.8"}]]);
+const Yoga = /*#__PURE__*/ createIcon("yoga", "Yoga", [["circle",{"cx":"12","cy":"4.6","r":"1.9"}],["path",{"d":"M12 8.5v7M12 10 7.5 6.8M12 10l4.5-3.2"}],["path",{"d":"M12 15.5V21M12 16l4.3 1.3-3.8 2.2"}]]);
+const Meditation = /*#__PURE__*/ createIcon("meditation", "Meditation", [["circle",{"cx":"12","cy":"5.5","r":"2.2"}],["path",{"d":"M12 9.5v4.5M12 10.5c-2.7 0-4.7 1.6-5.7 4.5M12 10.5c2.7 0 4.7 1.6 5.7 4.5"}],["path",{"d":"M4.5 20c0-2 3.4-3.6 7.5-3.6s7.5 1.6 7.5 3.6z"}]]);
+const HeartPulse = /*#__PURE__*/ createIcon("heart-pulse", "HeartPulse", [["path",{"d":"M12 20.5C7 17 3.5 13.8 3.5 9.8A4.3 4.3 0 0 1 12 8a4.3 4.3 0 0 1 8.5 1.8c0 4-3.5 7.2-8.5 10.7z"}],["path",{"d":"M6.5 12.5H9l1.4-2.4 2.4 4.8 1.5-2.4h2.2"}]]);
+const Activity = /*#__PURE__*/ createIcon("activity", "Activity", [["path",{"d":"M3 12h4l2.5-7 5 14 2.5-7H21"}]]);
+const Droplet = /*#__PURE__*/ createIcon("droplet", "Droplet", [["path",{"d":"M12 3.5C9 7 6 10 6 14a6 6 0 0 0 12 0c0-4-3-7-6-10.5z"}],["path",{"d":"M9.6 15a2.7 2.7 0 0 0 2.4 2.5"}]]);
+const Leaf = /*#__PURE__*/ createIcon("leaf", "Leaf", [["path",{"d":"M5 19.5C4.5 11 9.5 4.5 20 4c.5 10-5.5 16-15 15.5z"}],["path",{"d":"M5 19.5 13.5 11"}]]);
+const Plant = /*#__PURE__*/ createIcon("plant", "Plant", [["path",{"d":"M12 21v-9"}],["path",{"d":"M12 14.5C8 14.5 5.5 12 5.5 8.5c3.5 0 6.5 2 6.5 6z"}],["path",{"d":"M12 11.5c0-4 2.5-6.5 6.5-6.5 0 4-2.5 6.5-6.5 6.5z"}],["path",{"d":"M8.5 21h7"}]]);
+const Sparkle = /*#__PURE__*/ createIcon("sparkle", "Sparkle", [["path",{"d":"M12 2.5C12.57 9.05 14.95 11.43 21.5 12C14.95 12.57 12.57 14.95 12 21.5C11.43 14.95 9.05 12.57 2.5 12C9.05 11.43 11.43 9.05 12 2.5z"}]]);
+const Stars = /*#__PURE__*/ createIcon("stars", "Stars", [["path",{"d":"M9.5 6.3L11.5 10.75L16.35 11.28L12.73 14.55L13.73 19.32L9.5 16.9L5.27 19.32L6.27 14.55L2.65 11.28L7.5 10.75z"}],["path",{"d":"M19 2.7C19.17 4.63 19.87 5.33 21.8 5.5C19.87 5.67 19.17 6.37 19 8.3C18.83 6.37 18.13 5.67 16.2 5.5C18.13 5.33 18.83 4.63 19 2.7z"}],["circle",{"cx":"19.5","cy":"15.5","r":"1","fill":"currentColor","stroke":"none"}]]);
+const Crown = /*#__PURE__*/ createIcon("crown", "Crown", [["path",{"d":"M4.2 17.5 3.5 8l4.8 4.2L12 5.5l3.7 6.7L20.5 8l-.7 9.5z"}],["path",{"d":"M4.5 20.5h15"}]]);
+const Diamond = /*#__PURE__*/ createIcon("diamond", "Diamond", [["path",{"d":"M7 4h10l4 5-9 11L3 9z"}],["path",{"d":"M3 9h18M9.5 4 8 9l4 11 4-11-1.5-5"}]]);
+const Gem = /*#__PURE__*/ createIcon("gem", "Gem", [["path",{"d":"M12 3.2 20.3 12 12 20.8 3.7 12z"}],["path",{"d":"M3.7 12h16.6M12 3.2 9 12l3 8.8 3-8.8z"}]]);
+const Badge = /*#__PURE__*/ createIcon("badge", "Badge", [["path",{"d":"M12 2.5L12.91 2.81L13.68 3.57L14.31 4.38L14.95 4.89L15.75 4.98L16.78 4.85L17.86 4.86L18.72 5.28L19.14 6.14L19.15 7.22L19.02 8.25L19.11 9.05L19.62 9.69L20.43 10.32L21.19 11.09L21.5 12L21.19 12.91L20.43 13.68L19.62 14.31L19.11 14.95L19.02 15.75L19.15 16.78L19.14 17.86L18.72 18.72L17.86 19.14L16.78 19.15L15.75 19.02L14.95 19.11L14.31 19.62L13.68 20.43L12.91 21.19L12 21.5L11.09 21.19L10.32 20.43L9.69 19.62L9.05 19.11L8.25 19.02L7.22 19.15L6.14 19.14L5.28 18.72L4.86 17.86L4.85 16.78L4.98 15.75L4.89 14.95L4.38 14.31L3.57 13.68L2.81 12.91L2.5 12L2.81 11.09L3.57 10.32L4.38 9.69L4.89 9.05L4.98 8.25L4.85 7.22L4.86 6.14L5.28 5.28L6.14 4.86L7.22 4.85L8.25 4.98L9.05 4.89L9.69 4.38L10.32 3.57L11.09 2.81z"}],["path",{"d":"M12 8.7L13 10.92L15.42 11.19L13.62 12.83L14.12 15.21L12 14L9.88 15.21L10.38 12.83L8.58 11.19L11 10.92z"}]]);
+const Verified = /*#__PURE__*/ createIcon("verified", "Verified", [["path",{"d":"M12 2.5L12.91 2.81L13.68 3.57L14.31 4.38L14.95 4.89L15.75 4.98L16.78 4.85L17.86 4.86L18.72 5.28L19.14 6.14L19.15 7.22L19.02 8.25L19.11 9.05L19.62 9.69L20.43 10.32L21.19 11.09L21.5 12L21.19 12.91L20.43 13.68L19.62 14.31L19.11 14.95L19.02 15.75L19.15 16.78L19.14 17.86L18.72 18.72L17.86 19.14L16.78 19.15L15.75 19.02L14.95 19.11L14.31 19.62L13.68 20.43L12.91 21.19L12 21.5L11.09 21.19L10.32 20.43L9.69 19.62L9.05 19.11L8.25 19.02L7.22 19.15L6.14 19.14L5.28 18.72L4.86 17.86L4.85 16.78L4.98 15.75L4.89 14.95L4.38 14.31L3.57 13.68L2.81 12.91L2.5 12L2.81 11.09L3.57 10.32L4.38 9.69L4.89 9.05L4.98 8.25L4.85 7.22L4.86 6.14L5.28 5.28L6.14 4.86L7.22 4.85L8.25 4.98L9.05 4.89L9.69 4.38L10.32 3.57L11.09 2.81z"}],["path",{"d":"m8.6 12.2 2.4 2.4 4.4-4.6"}]]);
+const Award = /*#__PURE__*/ createIcon("award", "Award", [["circle",{"cx":"12","cy":"9.5","r":"5.8"}],["path",{"d":"m8.7 14.3-1.7 7 5-2.6 5 2.6-1.7-7"}],["circle",{"cx":"12","cy":"9.5","r":"1.2","fill":"currentColor","stroke":"none"}]]);
+const Trophy = /*#__PURE__*/ createIcon("trophy", "Trophy", [["path",{"d":"M7.5 4h9v5.5a4.5 4.5 0 0 1-9 0z"}],["path",{"d":"M7.5 6.2H5a1 1 0 0 0-1 1v.3a3.5 3.5 0 0 0 3.7 3.5M16.5 6.2H19a1 1 0 0 1 1 1v.3a3.5 3.5 0 0 1-3.7 3.5"}],["path",{"d":"M12 14v4M8.5 20.5h7M9.5 18h5"}]]);
+const Target = /*#__PURE__*/ createIcon("target", "Target", [["circle",{"cx":"12","cy":"12","r":"9"}],["circle",{"cx":"12","cy":"12","r":"5"}],["circle",{"cx":"12","cy":"12","r":"1.3","fill":"currentColor","stroke":"none"}]]);
+const Flag = /*#__PURE__*/ createIcon("flag", "Flag", [["path",{"d":"M5.5 21V3.5"}],["path",{"d":"M5.5 4.5h13.5l-3 4.3 3 4.2H5.5"}]]);
+const Rocket = /*#__PURE__*/ createIcon("rocket", "Rocket", [["path",{"d":"M12 2.5c3.5 2.5 5 6 5 9.5l-2 3.5H9L7 12c0-3.5 1.5-7 5-9.5z"}],["circle",{"cx":"12","cy":"9","r":"1.6"}],["path",{"d":"M7 12.5 4.5 16l3 .5M17 12.5l2.5 3.5-3 .5M10.5 18.5 12 21l1.5-2.5"}]]);
+const Lightning = /*#__PURE__*/ createIcon("lightning", "Lightning", [["path",{"d":"M16.5 15.5h.5a4 4 0 0 0 .6-7.95A5.6 5.6 0 0 0 7 9.2a4.2 4.2 0 0 0-.3 8.3"}],["path",{"d":"m12.5 11-2.5 4.5h4l-2.5 4.5"}]]);
+const Bolt = /*#__PURE__*/ createIcon("bolt", "Bolt", [["circle",{"cx":"12","cy":"12","r":"9"}],["path",{"d":"M12.8 6.5 8.5 12.7h3.3l-.6 4.8 4.3-6.2h-3.3z"}]]);
+const ArrowLeft = /*#__PURE__*/ createIcon("arrow-left", "ArrowLeft", [["path",{"d":"M20 12H4M10 6l-6 6 6 6"}]]);
+const ArrowRight = /*#__PURE__*/ createIcon("arrow-right", "ArrowRight", [["path",{"d":"M4 12h16M14 6l6 6-6 6"}]]);
+const ArrowUp = /*#__PURE__*/ createIcon("arrow-up", "ArrowUp", [["path",{"d":"M12 20V4M6 10l6-6 6 6"}]]);
+const ArrowDown = /*#__PURE__*/ createIcon("arrow-down", "ArrowDown", [["path",{"d":"M12 4v16M6 14l6 6 6-6"}]]);
+const External = /*#__PURE__*/ createIcon("external", "External", [["path",{"d":"M20.5 12.5v4a3 3 0 0 1-3 3h-11a3 3 0 0 1-3-3v-9a3 3 0 0 1 3-3h4"}],["path",{"d":"M14 3.5h6.5V10M20.5 3.5 11 13"}]]);
+const Check = /*#__PURE__*/ createIcon("check", "Check", [["path",{"d":"m4.5 12.5 5 5 10-11"}]]);
+const Info = /*#__PURE__*/ createIcon("info", "Info", [["rect",{"x":"3.5","y":"3.5","width":"17","height":"17","rx":"5"}],["path",{"d":"M12 11v5.2"}],["circle",{"cx":"12","cy":"7.9","r":"1","fill":"currentColor","stroke":"none"}]]);
+const Alert = /*#__PURE__*/ createIcon("alert", "Alert", [["rect",{"x":"3.5","y":"3.5","width":"17","height":"17","rx":"5"}],["path",{"d":"M12 7.5v5.2"}],["circle",{"cx":"12","cy":"16.2","r":"1","fill":"currentColor","stroke":"none"}]]);
+const Link2 = /*#__PURE__*/ createIcon("link-2", "Link2", [["path",{"d":"M10 7.5H7.5a4.5 4.5 0 0 0 0 9H10M14 7.5h2.5a4.5 4.5 0 0 1 0 9H14M8.5 12h7"}]]);
+const Copy2 = /*#__PURE__*/ createIcon("copy-2", "Copy2", [["rect",{"x":"8","y":"8.5","width":"13","height":"12.5","rx":"2.5"}],["path",{"d":"M5.5 15.5H5.2a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2H13a2 2 0 0 1 2 2v.5"}],["path",{"d":"M11.5 13.2h6M11.5 16.8h3.5"}]]);
+const Trash2 = /*#__PURE__*/ createIcon("trash-2", "Trash2", [["path",{"d":"M3.5 6.5h17M9 6.5V5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5v1.5"}],["path",{"d":"M5.5 6.5l.9 12.2a2 2 0 0 0 2 1.8h7.2a2 2 0 0 0 2-1.8l.9-12.2"}],["path",{"d":"m10 11 4 5.5M14 11l-4 5.5"}]]);
+const Edit2 = /*#__PURE__*/ createIcon("edit-2", "Edit2", [["path",{"d":"M15.2 4.3a2.1 2.1 0 0 1 3 0l1.5 1.5a2.1 2.1 0 0 1 0 3L8.8 19.7 4 20.5l.8-4.8z"}],["path",{"d":"m13.2 6.3 4.5 4.5M13 20.5h7.5"}]]);
+const Prompt = /*#__PURE__*/ createIcon("prompt", "Prompt", [["path",{"d":"M12 5H6.5A3.5 3.5 0 0 0 3 8.5v7A3.5 3.5 0 0 0 6.5 19h11a3.5 3.5 0 0 0 3.5-3.5V12"}],["path",{"d":"m7.5 10.5 3 2.5-3 2.5M12.5 16h4"}],["path",{"d":"M18 2.5C18.22 5.05 19.15 5.98 21.7 6.2C19.15 6.42 18.22 7.35 18 9.9C17.78 7.35 16.85 6.42 14.3 6.2C16.85 5.98 17.78 5.05 18 2.5z"}]]);
+const Token = /*#__PURE__*/ createIcon("token", "Token", [["rect",{"x":"3","y":"4.5","width":"10","height":"5.5","rx":"2.2"}],["rect",{"x":"15","y":"4.5","width":"6","height":"5.5","rx":"2.2"}],["rect",{"x":"3","y":"13.5","width":"6","height":"5.5","rx":"2.2"}],["rect",{"x":"11","y":"13.5","width":"10","height":"5.5","rx":"2.2"}]]);
+const Agent = /*#__PURE__*/ createIcon("agent", "Agent", [["circle",{"cx":"10","cy":"9","r":"3.4"}],["path",{"d":"M3.5 20.5c0-3.8 2.8-6 6.5-6s6.5 2.2 6.5 6z"}],["path",{"d":"M18.7 2.8C18.88 4.87 19.63 5.62 21.7 5.8C19.63 5.98 18.88 6.73 18.7 8.8C18.52 6.73 17.77 5.98 15.7 5.8C17.77 5.62 18.52 4.87 18.7 2.8z"}]]);
+const ChatAi = /*#__PURE__*/ createIcon("chat-ai", "ChatAi", [["path",{"d":"M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-4 3.5V17H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"}],["path",{"d":"M12 7.2C12.2 9.48 13.02 10.3 15.3 10.5C13.02 10.7 12.2 11.52 12 13.8C11.8 11.52 10.98 10.7 8.7 10.5C10.98 10.3 11.8 9.48 12 7.2z"}]]);
+const Generate = /*#__PURE__*/ createIcon("generate", "Generate", [["path",{"d":"M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"}],["path",{"d":"M12 7C12.3 10.45 13.55 11.7 17 12C13.55 12.3 12.3 13.55 12 17C11.7 13.55 10.45 12.3 7 12C10.45 11.7 11.7 10.45 12 7z"}]]);
+const ImageAi = /*#__PURE__*/ createIcon("image-ai", "ImageAi", [["path",{"d":"M11 5H5.5A2.5 2.5 0 0 0 3 7.5v11A2.5 2.5 0 0 0 5.5 21h11a2.5 2.5 0 0 0 2.5-2.5V13"}],["path",{"d":"m3.5 18 4.5-4.5 3.5 3.5 2.5-2.5L19 17"}],["path",{"d":"M17.5 2.7C17.73 5.32 18.68 6.27 21.3 6.5C18.68 6.73 17.73 7.68 17.5 10.3C17.27 7.68 16.32 6.73 13.7 6.5C16.32 6.27 17.27 5.32 17.5 2.7z"}]]);
+const VoiceAi = /*#__PURE__*/ createIcon("voice-ai", "VoiceAi", [["rect",{"x":"7","y":"3","width":"7","height":"11.5","rx":"3.5"}],["path",{"d":"M4 11.5a6.5 6.5 0 0 0 13 0M10.5 18v3M7.5 21h6"}],["path",{"d":"M19 3.3C19.19 5.51 19.99 6.31 22.2 6.5C19.99 6.69 19.19 7.49 19 9.7C18.81 7.49 18.01 6.69 15.8 6.5C18.01 6.31 18.81 5.51 19 3.3z"}]]);
+const Database = /*#__PURE__*/ createIcon("database", "Database", [["path",{"d":"M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3z"}],["path",{"d":"M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"}],["path",{"d":"M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"}]]);
+const Server = /*#__PURE__*/ createIcon("server", "Server", [["rect",{"x":"3","y":"4","width":"18","height":"7","rx":"2.5"}],["rect",{"x":"3","y":"13","width":"18","height":"7","rx":"2.5"}],["circle",{"cx":"7","cy":"7.5","r":"1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"7","cy":"16.5","r":"1","fill":"currentColor","stroke":"none"}],["path",{"d":"M11.5 7.5H17M11.5 16.5H17"}]]);
+const Api = /*#__PURE__*/ createIcon("api", "Api", [["path",{"d":"M8.5 4.5C6.7 4.5 6.5 5.7 6.5 7.3v2c0 1.5-.8 2.7-2.5 2.7 1.7 0 2.5 1.2 2.5 2.7v2c0 1.6.2 2.8 2 2.8M15.5 4.5c1.8 0 2 1.2 2 2.8v2c0 1.5.8 2.7 2.5 2.7-1.7 0-2.5 1.2-2.5 2.7v2c0 1.6-.2 2.8-2 2.8"}],["circle",{"cx":"10.5","cy":"12","r":"1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"13.5","cy":"12","r":"1","fill":"currentColor","stroke":"none"}]]);
 
-export const iconNames = ["message","code","analytics","wallet","image","video","zap","settings","search","bell","calendar","mail","folder","file-text","cloud-upload","cloud-download","link","user","users","lock","shield-check","trash","star","heart","map-pin","home","grid","toggle-on","toggle-off","refresh","share","download","plus-circle","minus-circle","check-circle","x-circle","arrow-left-circle","arrow-right-circle","arrow-up-circle","arrow-down-circle","crop","scan","chevron-down","chevron-up","chevron-left","chevron-right","menu","apps","brush","pencil","wand","box","layers","pie-chart","trending-up","bar-chart","send","bookmark","users-group","brain","bot","sparkles","neural-network","ai-chip","wand-sparkle","robot","magic-cursor","model","workflow","help-circle","info-circle","alert-triangle","warning","eye","eye-off","copy","clipboard","undo","redo","filter","sort","external-link","more-horizontal","more-vertical","command","keyboard","calendar-days","briefcase","building","receipt","invoice","calculator","bank","coins","project-timeline","kanban-board","task-list","milestone","meeting","presentation","contract","signature","fingerprint","x","plus","minus","edit","save","print","play","pause","volume","mute","music","headphones","film","camera","mic","clock","timer","loading","spinner","sun","moon","globe","sidebar","panel-left","panel-right","maximize","minimize","fullscreen","wifi","battery","calendar-check","phone","reply","forward","thumbs-up","thumbs-down","file","file-plus","upload","cart","shopping-bag","credit-card","gift","tag","percent"];
+export const iconNames = ["message","code","analytics","wallet","image","video","zap","settings","search","bell","calendar","mail","folder","file-text","cloud-upload","cloud-download","link","user","users","lock","shield-check","trash","star","heart","map-pin","home","grid","toggle-on","toggle-off","refresh","share","download","plus-circle","minus-circle","check-circle","x-circle","arrow-left-circle","arrow-right-circle","arrow-up-circle","arrow-down-circle","crop","scan","chevron-down","chevron-up","chevron-left","chevron-right","menu","apps","brush","pencil","wand","box","layers","pie-chart","trending-up","bar-chart","send","bookmark","users-group","brain","bot","sparkles","neural-network","ai-chip","wand-sparkle","robot","magic-cursor","model","workflow","help-circle","info-circle","alert-triangle","warning","eye","eye-off","copy","clipboard","undo","redo","filter","sort","external-link","more-horizontal","more-vertical","command","keyboard","calendar-days","briefcase","building","receipt","invoice","calculator","bank","coins","project-timeline","kanban-board","task-list","milestone","meeting","presentation","contract","signature","fingerprint","x","plus","minus","edit","save","print","play","pause","volume","mute","music","headphones","film","camera","mic","clock","timer","loading","spinner","sun","moon","globe","sidebar","panel-left","panel-right","maximize","minimize","fullscreen","wifi","battery","calendar-check","phone","reply","forward","thumbs-up","thumbs-down","file","file-plus","upload","cart","shopping-bag","credit-card","gift","tag","percent","bed","bed-double","sleep","moon-zzz","alarm","alarm-snooze","sunrise","sunset","yoga","meditation","heart-pulse","activity","droplet","leaf","plant","sparkle","stars","crown","diamond","gem","badge","verified","award","trophy","target","flag","rocket","lightning","bolt","arrow-left","arrow-right","arrow-up","arrow-down","external","check","info","alert","link-2","copy-2","trash-2","edit-2","prompt","token","agent","chat-ai","generate","image-ai","voice-ai","database","server","api"];
 
 export {
   Message,
@@ -482,6 +533,108 @@ export {
   Tag as TagIcon,
   Percent,
   Percent as PercentIcon,
+  Bed,
+  Bed as BedIcon,
+  BedDouble,
+  BedDouble as BedDoubleIcon,
+  Sleep,
+  Sleep as SleepIcon,
+  MoonZzz,
+  MoonZzz as MoonZzzIcon,
+  Alarm,
+  Alarm as AlarmIcon,
+  AlarmSnooze,
+  AlarmSnooze as AlarmSnoozeIcon,
+  Sunrise,
+  Sunrise as SunriseIcon,
+  Sunset,
+  Sunset as SunsetIcon,
+  Yoga,
+  Yoga as YogaIcon,
+  Meditation,
+  Meditation as MeditationIcon,
+  HeartPulse,
+  HeartPulse as HeartPulseIcon,
+  Activity,
+  Activity as ActivityIcon,
+  Droplet,
+  Droplet as DropletIcon,
+  Leaf,
+  Leaf as LeafIcon,
+  Plant,
+  Plant as PlantIcon,
+  Sparkle,
+  Sparkle as SparkleIcon,
+  Stars,
+  Stars as StarsIcon,
+  Crown,
+  Crown as CrownIcon,
+  Diamond,
+  Diamond as DiamondIcon,
+  Gem,
+  Gem as GemIcon,
+  Badge,
+  Badge as BadgeIcon,
+  Verified,
+  Verified as VerifiedIcon,
+  Award,
+  Award as AwardIcon,
+  Trophy,
+  Trophy as TrophyIcon,
+  Target,
+  Target as TargetIcon,
+  Flag,
+  Flag as FlagIcon,
+  Rocket,
+  Rocket as RocketIcon,
+  Lightning,
+  Lightning as LightningIcon,
+  Bolt,
+  Bolt as BoltIcon,
+  ArrowLeft,
+  ArrowLeft as ArrowLeftIcon,
+  ArrowRight,
+  ArrowRight as ArrowRightIcon,
+  ArrowUp,
+  ArrowUp as ArrowUpIcon,
+  ArrowDown,
+  ArrowDown as ArrowDownIcon,
+  External,
+  External as ExternalIcon,
+  Check,
+  Check as CheckIcon,
+  Info,
+  Info as InfoIcon,
+  Alert,
+  Alert as AlertIcon,
+  Link2,
+  Link2 as Link2Icon,
+  Copy2,
+  Copy2 as Copy2Icon,
+  Trash2,
+  Trash2 as Trash2Icon,
+  Edit2,
+  Edit2 as Edit2Icon,
+  Prompt,
+  Prompt as PromptIcon,
+  Token,
+  Token as TokenIcon,
+  Agent,
+  Agent as AgentIcon,
+  ChatAi,
+  ChatAi as ChatAiIcon,
+  Generate,
+  Generate as GenerateIcon,
+  ImageAi,
+  ImageAi as ImageAiIcon,
+  VoiceAi,
+  VoiceAi as VoiceAiIcon,
+  Database,
+  Database as DatabaseIcon,
+  Server,
+  Server as ServerIcon,
+  Api,
+  Api as ApiIcon,
   X as Close,
   X as CloseIcon,
 };

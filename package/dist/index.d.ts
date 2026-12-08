@@ -161,7 +161,58 @@ export type IconName =
   | "credit-card"
   | "gift"
   | "tag"
-  | "percent";
+  | "percent"
+  | "bed"
+  | "bed-double"
+  | "sleep"
+  | "moon-zzz"
+  | "alarm"
+  | "alarm-snooze"
+  | "sunrise"
+  | "sunset"
+  | "yoga"
+  | "meditation"
+  | "heart-pulse"
+  | "activity"
+  | "droplet"
+  | "leaf"
+  | "plant"
+  | "sparkle"
+  | "stars"
+  | "crown"
+  | "diamond"
+  | "gem"
+  | "badge"
+  | "verified"
+  | "award"
+  | "trophy"
+  | "target"
+  | "flag"
+  | "rocket"
+  | "lightning"
+  | "bolt"
+  | "arrow-left"
+  | "arrow-right"
+  | "arrow-up"
+  | "arrow-down"
+  | "external"
+  | "check"
+  | "info"
+  | "alert"
+  | "link-2"
+  | "copy-2"
+  | "trash-2"
+  | "edit-2"
+  | "prompt"
+  | "token"
+  | "agent"
+  | "chat-ai"
+  | "generate"
+  | "image-ai"
+  | "voice-ai"
+  | "database"
+  | "server"
+  | "api";
 
 export declare const iconNames: readonly IconName[];
 
@@ -461,5 +512,107 @@ export declare const Tag: HandiconComponent;
 export declare const TagIcon: HandiconComponent;
 export declare const Percent: HandiconComponent;
 export declare const PercentIcon: HandiconComponent;
+export declare const Bed: HandiconComponent;
+export declare const BedIcon: HandiconComponent;
+export declare const BedDouble: HandiconComponent;
+export declare const BedDoubleIcon: HandiconComponent;
+export declare const Sleep: HandiconComponent;
+export declare const SleepIcon: HandiconComponent;
+export declare const MoonZzz: HandiconComponent;
+export declare const MoonZzzIcon: HandiconComponent;
+export declare const Alarm: HandiconComponent;
+export declare const AlarmIcon: HandiconComponent;
+export declare const AlarmSnooze: HandiconComponent;
+export declare const AlarmSnoozeIcon: HandiconComponent;
+export declare const Sunrise: HandiconComponent;
+export declare const SunriseIcon: HandiconComponent;
+export declare const Sunset: HandiconComponent;
+export declare const SunsetIcon: HandiconComponent;
+export declare const Yoga: HandiconComponent;
+export declare const YogaIcon: HandiconComponent;
+export declare const Meditation: HandiconComponent;
+export declare const MeditationIcon: HandiconComponent;
+export declare const HeartPulse: HandiconComponent;
+export declare const HeartPulseIcon: HandiconComponent;
+export declare const Activity: HandiconComponent;
+export declare const ActivityIcon: HandiconComponent;
+export declare const Droplet: HandiconComponent;
+export declare const DropletIcon: HandiconComponent;
+export declare const Leaf: HandiconComponent;
+export declare const LeafIcon: HandiconComponent;
+export declare const Plant: HandiconComponent;
+export declare const PlantIcon: HandiconComponent;
+export declare const Sparkle: HandiconComponent;
+export declare const SparkleIcon: HandiconComponent;
+export declare const Stars: HandiconComponent;
+export declare const StarsIcon: HandiconComponent;
+export declare const Crown: HandiconComponent;
+export declare const CrownIcon: HandiconComponent;
+export declare const Diamond: HandiconComponent;
+export declare const DiamondIcon: HandiconComponent;
+export declare const Gem: HandiconComponent;
+export declare const GemIcon: HandiconComponent;
+export declare const Badge: HandiconComponent;
+export declare const BadgeIcon: HandiconComponent;
+export declare const Verified: HandiconComponent;
+export declare const VerifiedIcon: HandiconComponent;
+export declare const Award: HandiconComponent;
+export declare const AwardIcon: HandiconComponent;
+export declare const Trophy: HandiconComponent;
+export declare const TrophyIcon: HandiconComponent;
+export declare const Target: HandiconComponent;
+export declare const TargetIcon: HandiconComponent;
+export declare const Flag: HandiconComponent;
+export declare const FlagIcon: HandiconComponent;
+export declare const Rocket: HandiconComponent;
+export declare const RocketIcon: HandiconComponent;
+export declare const Lightning: HandiconComponent;
+export declare const LightningIcon: HandiconComponent;
+export declare const Bolt: HandiconComponent;
+export declare const BoltIcon: HandiconComponent;
+export declare const ArrowLeft: HandiconComponent;
+export declare const ArrowLeftIcon: HandiconComponent;
+export declare const ArrowRight: HandiconComponent;
+export declare const ArrowRightIcon: HandiconComponent;
+export declare const ArrowUp: HandiconComponent;
+export declare const ArrowUpIcon: HandiconComponent;
+export declare const ArrowDown: HandiconComponent;
+export declare const ArrowDownIcon: HandiconComponent;
+export declare const External: HandiconComponent;
+export declare const ExternalIcon: HandiconComponent;
+export declare const Check: HandiconComponent;
+export declare const CheckIcon: HandiconComponent;
+export declare const Info: HandiconComponent;
+export declare const InfoIcon: HandiconComponent;
+export declare const Alert: HandiconComponent;
+export declare const AlertIcon: HandiconComponent;
+export declare const Link2: HandiconComponent;
+export declare const Link2Icon: HandiconComponent;
+export declare const Copy2: HandiconComponent;
+export declare const Copy2Icon: HandiconComponent;
+export declare const Trash2: HandiconComponent;
+export declare const Trash2Icon: HandiconComponent;
+export declare const Edit2: HandiconComponent;
+export declare const Edit2Icon: HandiconComponent;
+export declare const Prompt: HandiconComponent;
+export declare const PromptIcon: HandiconComponent;
+export declare const Token: HandiconComponent;
+export declare const TokenIcon: HandiconComponent;
+export declare const Agent: HandiconComponent;
+export declare const AgentIcon: HandiconComponent;
+export declare const ChatAi: HandiconComponent;
+export declare const ChatAiIcon: HandiconComponent;
+export declare const Generate: HandiconComponent;
+export declare const GenerateIcon: HandiconComponent;
+export declare const ImageAi: HandiconComponent;
+export declare const ImageAiIcon: HandiconComponent;
+export declare const VoiceAi: HandiconComponent;
+export declare const VoiceAiIcon: HandiconComponent;
+export declare const Database: HandiconComponent;
+export declare const DatabaseIcon: HandiconComponent;
+export declare const Server: HandiconComponent;
+export declare const ServerIcon: HandiconComponent;
+export declare const Api: HandiconComponent;
+export declare const ApiIcon: HandiconComponent;
 export declare const Close: HandiconComponent;
 export declare const CloseIcon: HandiconComponent;
